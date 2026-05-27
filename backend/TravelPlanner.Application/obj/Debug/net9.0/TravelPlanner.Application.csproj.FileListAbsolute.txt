@@ -1,0 +1,16 @@
+D:\AI TP\ai tp\backend\TravelPlanner.Application\bin\Debug\net9.0\TravelPlanner.Application.deps.json
+D:\AI TP\ai tp\backend\TravelPlanner.Application\bin\Debug\net9.0\TravelPlanner.Application.dll
+D:\AI TP\ai tp\backend\TravelPlanner.Application\bin\Debug\net9.0\TravelPlanner.Application.pdb
+D:\AI TP\ai tp\backend\TravelPlanner.Application\bin\Debug\net9.0\TravelPlanner.Domain.dll
+D:\AI TP\ai tp\backend\TravelPlanner.Application\bin\Debug\net9.0\TravelPlanner.Domain.pdb
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.csproj.AssemblyReference.cache
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.AssemblyInfoInputs.cache
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.AssemblyInfo.cs
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.csproj.CoreCompileInputs.cache
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.sourcelink.json
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPl.808A7A70.Up2Date
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.dll
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\refint\TravelPlanner.Application.dll
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\TravelPlanner.Application.pdb
+D:\AI TP\ai tp\backend\TravelPlanner.Application\obj\Debug\net9.0\ref\TravelPlanner.Application.dll

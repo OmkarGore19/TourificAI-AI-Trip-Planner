@@ -1,4 +1,4 @@
-TourificAI - A full-stack AI trip planner developed using React, Gemini AI, Firebase, and TailwindCSS! 🌍✨
+# TourificAI-AI-Trip-Planner - A full-stack AI trip planner developed using React, Gemini AI, Firebase, and TailwindCSS! 🌍✨
 
 About the Project:
 TourificAI is designed to simplify travel planning by leveraging the power of AI. Users can input their travel preferences, and the app generates personalized itineraries, including hotel recommendations and activities based on their selected budget and duration.

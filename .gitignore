@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+
+# Legacy Project Code
+legacy_project_v1/
